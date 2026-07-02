@@ -1,0 +1,127 @@
+# vsim -novopt -suppress 12110 top -l mem_tb.log 
+# Start time: 21:28:41 on Jun 25,2026
+# ** Warning: (vsim-8891) All optimizations are disabled because the -novopt option is in effect. This will cause your simulation to run very slowly. If you are using this switch to preserve visibility for Debug or PLI features, please see the User's Manual section on Preserving Object Visibility with vopt. -novopt option is now deprecated and will be removed in future releases.
+# Refreshing C:/Navya/VLSIGURU/single_port_memory_project_sv_tb/work.top
+# ** Warning: (vlog-8891) All optimizations are disabled because the -novopt option is in effect. This will cause your simulation to run very slowly. If you are using this switch to preserve visibility for Debug or PLI features, please see the User's Manual section on Preserving Object Visibility with vopt. -novopt option is now deprecated and will be removed in future releases.
+# Refreshing C:/Navya/VLSIGURU/single_port_memory_project_sv_tb/work.list_svh_unit
+# ** Warning: (vlog-8891) All optimizations are disabled because the -novopt option is in effect. This will cause your simulation to run very slowly. If you are using this switch to preserve visibility for Debug or PLI features, please see the User's Manual section on Preserving Object Visibility with vopt. -novopt option is now deprecated and will be removed in future releases.
+# Loading sv_std.std
+# Loading work.list_svh_unit
+# Loading work.top
+# Refreshing C:/Navya/VLSIGURU/single_port_memory_project_sv_tb/work.intf
+# ** Warning: (vlog-8891) All optimizations are disabled because the -novopt option is in effect. This will cause your simulation to run very slowly. If you are using this switch to preserve visibility for Debug or PLI features, please see the User's Manual section on Preserving Object Visibility with vopt. -novopt option is now deprecated and will be removed in future releases.
+# Loading work.intf
+# Refreshing C:/Navya/VLSIGURU/single_port_memory_project_sv_tb/work.memory
+# ** Warning: (vlog-8891) All optimizations are disabled because the -novopt option is in effect. This will cause your simulation to run very slowly. If you are using this switch to preserve visibility for Debug or PLI features, please see the User's Manual section on Preserving Object Visibility with vopt. -novopt option is now deprecated and will be removed in future releases.
+# Loading work.memory
+# ** Warning: (vsim-8441) Clocking block output vif.bfm_cb.wr_rd is not legal in this
+# or another expression.
+#    Time: 0 ns  Iteration: 0  Region: /list_svh_unit File: mem_bfm.sv Line: 31
+# ----------time = 35 , name = monitor -----------
+# wr_rd = 1
+# wdata = 5
+# addr = 0
+# rdata = x
+# --------------------------------------------
+# ----------time = 75 , name = monitor -----------
+# wr_rd = 1
+# wdata = 184
+# addr = 5
+# rdata = x
+# --------------------------------------------
+# ----------time = 115 , name = monitor -----------
+# wr_rd = 1
+# wdata = 23
+# addr = 7
+# rdata = x
+# --------------------------------------------
+# ----------time = 155 , name = monitor -----------
+# wr_rd = 1
+# wdata = 209
+# addr = e
+# rdata = x
+# --------------------------------------------
+# ----------time = 195 , name = monitor -----------
+# wr_rd = 1
+# wdata = 50
+# addr = 9
+# rdata = x
+# --------------------------------------------
+# ----------time = 235 , name = monitor -----------
+# wr_rd = 0
+# wdata = x
+# addr = 0
+# rdata = 5
+# --------------------------------------------
+# ----------time = 275 , name = monitor -----------
+# wr_rd = 0
+# wdata = x
+# addr = 5
+# rdata = 184
+# --------------------------------------------
+# ----------time = 315 , name = monitor -----------
+# wr_rd = 0
+# wdata = x
+# addr = 7
+# rdata = 23
+# --------------------------------------------
+# ----------time = 355 , name = monitor -----------
+# wr_rd = 0
+# wdata = x
+# addr = e
+# rdata = 209
+# --------------------------------------------
+# ----------time = 395 , name = monitor -----------
+# wr_rd = 0
+# wdata = x
+# addr = 9
+# rdata = 50
+# --------------------------------------------
+# TESTCASE PASSED WITH MATCH = 5 , MISMATCH = 0
+# ** Note: $finish    : top.sv(38)
+#    Time: 1 us  Iteration: 0  Instance: /top
+# 1
+# Break in Module top at top.sv line 38
+quit -sim
+# End time: 21:33:24 on Jun 25,2026, Elapsed time: 0:04:43
+# Errors: 0, Warnings: 2
+pwd
+# C:/Navya/VLSIGURU/single_port_memory_project_sv_tb
+cd ..
+cd System_Verilog
+cd oops
+do run.do
+# ** Warning: (vlib-34) Library already exists at "work".
+# QuestaSim-64 vlog 10.7c Compiler 2018.08 Aug 18 2018
+# Start time: 21:33:57 on Jun 25,2026
+# vlog -reportprogress 300 a19.svh 
+# ** Warning: eth_tx.sv(1): (vlog-13233) Design unit "a19_svh_unit" already exists and will be overwritten. Overwriting SystemVerilog $unit with different source files.
+# -- Compiling package a19_svh_unit
+# ** Warning: eth_gen.sv(16): (vlog-2240) Treating stand-alone use of function 'randomize' as an implicit VOID cast.
+# ** Warning: eth_gen.sv(22): (vlog-2240) Treating stand-alone use of function 'randomize' as an implicit VOID cast.
+# ** Warning: eth_gen.sv(29): (vlog-2240) Treating stand-alone use of function 'randomize' as an implicit VOID cast.
+# ** Error: eth_env.sv(10): (vlog-2730) Undefined variable: 'gen2bfm'.
+# -- Compiling module top
+# ** Error: eth_env.sv(10): (vlog-2730) Undefined variable: 'gen2bfm'.
+# End time: 21:33:57 on Jun 25,2026, Elapsed time: 0:00:00
+# Errors: 2, Warnings: 4
+# ** Error: C:/questasim64_10.7c/win64/vlog failed.
+# Error in macro ./run.do line 2
+# C:/questasim64_10.7c/win64/vlog failed.
+#     while executing
+# "vlog a19.svh"
+do run.do
+# ** Warning: (vlib-34) Library already exists at "work".
+# QuestaSim-64 vlog 10.7c Compiler 2018.08 Aug 18 2018
+# Start time: 21:36:24 on Jun 25,2026
+# vlog -reportprogress 300 a19.svh 
+# -- Compiling package a19_svh_unit
+# ** Warning: eth_gen.sv(16): (vlog-2240) Treating stand-alone use of function 'randomize' as an implicit VOID cast.
+# ** Warning: eth_gen.sv(22): (vlog-2240) Treating stand-alone use of function 'randomize' as an implicit VOID cast.
+# ** Warning: eth_gen.sv(29): (vlog-2240) Treating stand-alone use of function 'randomize' as an implicit VOID cast.
+# -- Compiling module top
+# 
+# Top level modules:
+# 	top
+# End time: 21:36:24 on Jun 25,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 3

@@ -1,0 +1,13 @@
+`include "memory.v"
+`include "mem_interface.sv"
+`include "mem_tx.sv"
+`include "common.sv"
+`include "mem_bfm.sv"
+`include "mem_generator.sv"
+`include "mem_monitor.sv"
+`include "mem_cov.sv"
+`include "mem_agent.sv"
+`include "mem_scb.sv"
+`include "mem_env.sv"
+`include "top.sv"
+
